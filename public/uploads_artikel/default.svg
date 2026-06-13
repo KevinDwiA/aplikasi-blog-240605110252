@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101827"/>
+      <stop offset=".55" stop-color="#1d344b"/>
+      <stop offset="1" stop-color="#0b1220"/>
+    </linearGradient>
+    <filter id="blur" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+  </defs>
+  <rect width="1100" height="620" fill="url(#bg)"/>
+  <rect x="118" y="70" width="865" height="480" rx="22" fill="#111827" opacity=".92"/>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="28" font-weight="700">
+    <text x="174" y="145" fill="#94a3b8">33</text>
+    <text x="225" y="145" fill="#22d3ee">Route</text>
+    <text x="320" y="145" fill="#e5e7eb">::get(</text>
+    <text x="420" y="145" fill="#f59e0b">'/artikel'</text>
+    <text x="570" y="145" fill="#e5e7eb">, controller);</text>
+    <text x="174" y="205" fill="#94a3b8">34</text>
+    <text x="225" y="205" fill="#f472b6">public function</text>
+    <text x="458" y="205" fill="#a7f3d0">index</text>
+    <text x="535" y="205" fill="#e5e7eb">()</text>
+    <text x="174" y="265" fill="#94a3b8">35</text>
+    <text x="225" y="265" fill="#e5e7eb">{ return</text>
+    <text x="370" y="265" fill="#60a5fa"> view</text>
+    <text x="465" y="265" fill="#e5e7eb">(</text>
+    <text x="485" y="265" fill="#f59e0b">'blog'</text>
+    <text x="582" y="265" fill="#e5e7eb">); }</text>
+    <text x="174" y="325" fill="#94a3b8">36</text>
+    <text x="225" y="325" fill="#34d399">$artikel</text>
+    <text x="350" y="325" fill="#e5e7eb">= Artikel::latest()-&gt;get();</text>
+    <text x="174" y="385" fill="#94a3b8">37</text>
+    <text x="225" y="385" fill="#f59e0b">Blade</text>
+    <text x="320" y="385" fill="#e5e7eb"> template engine</text>
+  </g>
+  <circle cx="930" cy="110" r="90" fill="#22d3ee" opacity=".12" filter="url(#blur)"/>
+  <circle cx="182" cy="490" r="120" fill="#f97316" opacity=".10" filter="url(#blur)"/>
+</svg>
